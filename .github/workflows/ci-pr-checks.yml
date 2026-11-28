@@ -38,6 +38,8 @@ jobs:
           npm ci
 
       - name: Build main-site
+        env:
+          NEXT_PUBLIC_HEADSHOT_URL: https://aalokdeepassets.blob.core.windows.net/main-site/headshot.png
         run: npm run build --workspace=main-site
 
       - name: Build workbench (PR)
